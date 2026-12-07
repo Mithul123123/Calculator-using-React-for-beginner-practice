@@ -1,0 +1,21 @@
+label
+{
+    width: 100px;
+    height: 40px;
+    background-color: #3b3a3a;
+    margin-top: 60px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 85%;
+   border: 2px solid black;
+   color:white;
+}
+input{
+    margin-top: 10px;
+    width: 85%;
+    height: 40px;
+    font-size: larger;
+    font-weight: bolder;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}

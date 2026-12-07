@@ -1,0 +1,32 @@
+.container
+{
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+    border-radius: 30px;
+    align-items: center;
+    backdrop-filter:blur(10px);
+    box-shadow: 1px 1px 1px blue,-1px -1px 1px red;
+    animation:rotateShadow 2s linear infinite ;
+}
+@keyframes rotateShadow {
+ 0% {
+    box-shadow: 7px 0 7px red;     /* Right = red */
+  }
+  25% {
+    box-shadow: 0 7px 7px blue;    /* Bottom = blue */
+  }
+  50% {
+    box-shadow: -7px 0 7px red;    /* Left = red */
+  }
+  75% {
+    box-shadow: 0 -7px 7px blue;   /* Top = blue */
+  }
+  100% {
+    box-shadow: 7px 0 7px red;     /* Back to right = red */
+}
+
+}
